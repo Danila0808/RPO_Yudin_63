@@ -1,0 +1,87 @@
+Performing C++ SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: R:/MGTU/Projects/RPO/libs/build/x86/CMakeFiles/CMakeTmp
+
+Run Build Command(s):R:/Programms/Android/Sdk/cmake/3.22.1/bin/ninja.exe cmTC_2a4f2 && [1/2] Building CXX object CMakeFiles/cmTC_2a4f2.dir/src.cxx.o
+FAILED: CMakeFiles/cmTC_2a4f2.dir/src.cxx.o 
+R:\Programms\Android\Sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --target=i686-none-linux-android21 --sysroot=R:/Programms/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DCMAKE_HAVE_LIBC_PTHREAD  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -mstackrealign -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security    -fPIE -std=c++11 -MD -MT CMakeFiles/cmTC_2a4f2.dir/src.cxx.o -MF CMakeFiles\cmTC_2a4f2.dir\src.cxx.o.d -o CMakeFiles/cmTC_2a4f2.dir/src.cxx.o -c R:/MGTU/Projects/RPO/libs/build/x86/CMakeFiles/CMakeTmp/src.cxx
+R:/MGTU/Projects/RPO/libs/build/x86/CMakeFiles/CMakeTmp/src.cxx:13:3: error: use of undeclared identifier 'pthread_cancel'
+   13 |   pthread_cancel(thread);
+      |   ^
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+Source file was:
+#include <pthread.h>
+
+static void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_cancel(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: R:/MGTU/Projects/RPO/libs/build/x86/CMakeFiles/CMakeTmp
+
+Run Build Command(s):R:/Programms/Android/Sdk/cmake/3.22.1/bin/ninja.exe cmTC_27c65 && [1/2] Building CXX object CMakeFiles/cmTC_27c65.dir/CheckFunctionExists.cxx.o
+[2/2] Linking CXX executable cmTC_27c65
+FAILED: cmTC_27c65 
+cmd.exe /C "cd . && R:\Programms\Android\Sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --target=i686-none-linux-android21 --sysroot=R:/Programms/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -mstackrealign -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DCHECK_FUNCTION_EXISTS=pthread_create -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_27c65.dir/CheckFunctionExists.cxx.o -o cmTC_27c65  -lpthreads  -latomic -lm && cd ."
+ld.lld: error: unable to find library -lpthreads
+clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+ninja: build stopped: subcommand failed.
+
+
+
+Determining if the function pthread_create exists in the pthread failed with the following output:
+Change Dir: R:/MGTU/Projects/RPO/libs/build/x86/CMakeFiles/CMakeTmp
+
+Run Build Command(s):R:/Programms/Android/Sdk/cmake/3.22.1/bin/ninja.exe cmTC_23920 && [1/2] Building CXX object CMakeFiles/cmTC_23920.dir/CheckFunctionExists.cxx.o
+[2/2] Linking CXX executable cmTC_23920
+FAILED: cmTC_23920 
+cmd.exe /C "cd . && R:\Programms\Android\Sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --target=i686-none-linux-android21 --sysroot=R:/Programms/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -mstackrealign -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DCHECK_FUNCTION_EXISTS=pthread_create -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments CMakeFiles/cmTC_23920.dir/CheckFunctionExists.cxx.o -o cmTC_23920  -lpthread  -latomic -lm && cd ."
+ld.lld: error: unable to find library -lpthread
+clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+ninja: build stopped: subcommand failed.
+
+
+
+Determining if the fwrite_unlocked exist failed with the following output:
+Change Dir: R:/MGTU/Projects/RPO/libs/build/x86/CMakeFiles/CMakeTmp
+
+Run Build Command(s):R:/Programms/Android/Sdk/cmake/3.22.1/bin/ninja.exe cmTC_9865f && [1/2] Building CXX object CMakeFiles/cmTC_9865f.dir/CheckSymbolExists.cxx.o
+FAILED: CMakeFiles/cmTC_9865f.dir/CheckSymbolExists.cxx.o 
+R:\Programms\Android\Sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --target=i686-none-linux-android21 --sysroot=R:/Programms/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -mstackrealign -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security    -fPIE -std=c++11 -MD -MT CMakeFiles/cmTC_9865f.dir/CheckSymbolExists.cxx.o -MF CMakeFiles\cmTC_9865f.dir\CheckSymbolExists.cxx.o.d -o CMakeFiles/cmTC_9865f.dir/CheckSymbolExists.cxx.o -c R:/MGTU/Projects/RPO/libs/build/x86/CMakeFiles/CMakeTmp/CheckSymbolExists.cxx
+R:/MGTU/Projects/RPO/libs/build/x86/CMakeFiles/CMakeTmp/CheckSymbolExists.cxx:8:19: error: use of undeclared identifier 'fwrite_unlocked'
+    8 |   return ((int*)(&fwrite_unlocked))[argc];
+      |                   ^
+1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+File R:/MGTU/Projects/RPO/libs/build/x86/CMakeFiles/CMakeTmp/CheckSymbolExists.cxx:
+/* */
+#include <stdio.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef fwrite_unlocked
+  return ((int*)(&fwrite_unlocked))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
