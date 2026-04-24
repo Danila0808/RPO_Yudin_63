@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Подробный разбор проекта Transport Card Authorization API</title>
+  <style>
+    @page { size: A4; margin: 18mm 14mm 18mm 16mm; }
+    :root {
+      --text: #1f2937;
+      --muted: #4b5563;
+      --line: #d1d5db;
+      --soft: #f3f4f6;
+      --accent: #0f766e;
+      --accent-soft: #ecfeff;
+      --code: #111827;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      font: 14px/1.55 "Segoe UI", "Noto Sans", Arial, sans-serif;
+      background: white;
+    }
+    h1, h2, h3, h4 { line-height: 1.2; margin: 0 0 10px 0; color: #0f172a; }
+    h1 { font-size: 30px; margin-top: 8px; }
+    h2 { font-size: 22px; margin-top: 28px; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+    h3 { font-size: 18px; margin-top: 20px; }
+    h4 { font-size: 15px; margin-top: 16px; color: #0f766e; }
+    p { margin: 0 0 10px 0; }
+    ul, ol { margin: 0 0 12px 20px; padding: 0; }
+    li { margin: 0 0 5px 0; }
+    code, pre { font-family: Consolas, "Cascadia Mono", "Courier New", monospace; color: var(--code); }
+    code { background: #f3f4f6; border: 1px solid #e5e7eb; border-radius: 4px; padding: 1px 5px; font-size: 0.95em; }
+    pre {
+      white-space: pre-wrap;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin: 8px 0 12px 0;
+      overflow-wrap: anywhere;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0 14px 0; }
+    th, td { text-align: left; vertical-align: top; border: 1px solid var(--line); padding: 8px 9px; }
+    th { background: var(--soft); font-weight: 700; }
+    .hero {
+      padding: 18px 20px;
+      border: 1px solid #99f6e4;
+      background: linear-gradient(135deg, var(--accent-soft), #ffffff);
+      border-radius: 14px;
+      margin-bottom: 18px;
+    }
+    .note, .tip, .warn { border-radius: 10px; padding: 10px 12px; margin: 10px 0 12px 0; border-left: 4px solid; }
+    .note { background: #eff6ff; border-color: #2563eb; }
+    .tip { background: #ecfdf5; border-color: #16a34a; }
+    .warn { background: #fff7ed; border-color: #ea580c; }
+    .small { color: var(--muted); font-size: 12px; }
+    .path { font-weight: 700; color: #0f766e; }
+    .avoid-break { break-inside: avoid; page-break-inside: avoid; }
+  </style>
+</head>
+<body>
+  <div class="hero avoid-break">
+    <div class="small">Учебный документ по проекту</div>
+    <h1>Подробный разбор проекта Transport Card Authorization API</h1>
+    <p>Этот документ написан как учебное пособие для человека, который впервые работает с <strong>Go</strong>, <strong>SQLite3</strong>, <strong>REST API</strong>, <strong>JWT</strong>, <strong>Docker</strong> и <strong>Nginx</strong>. Он не просто пересказывает назначение проекта, а объясняет, <strong>как он устроен по файлам</strong>, <strong>как проходит запрос по системе</strong> и <strong>почему решения приняты именно так</strong>.</p>
+    <p>Проект: сервер авторизации платежей транспортными картами с CRUD API, аутентификацией пользователей и терминалов, SQLite-базой, миграциями, Swagger и HTTPS-доступом через Nginx.</p>
+  </div>
+
+  <h2>1. Что делает проект</h2>
+  <p>Проект реализует сервер, который обслуживает два типа клиентов:</p>
+  <ul>
+    <li>обычных пользователей системы: операторов и администраторов;</li>
+    <li>терминалы оплаты, которые должны проверить карту и разрешить или отклонить платеж.</li>
+  </ul>
+  <p>Система хранит в SQLite таблицы пользователей, терминалов, ключей, транспортных карт и транзакций. Приложение написано на Go, а снаружи отдается через Nginx по HTTPS. Для аутентификации используется JWT.</p>
+
+  <h2>2. Базовые идеи для новичка</h2>
+  <h3>2.1 Что такое Go в этом проекте</h3>
+  <p>Go здесь выступает как основной язык сервера. Программа компилируется в один бинарный файл, который внутри контейнера просто запускается как процесс. Весь сервер собран из пакетов, каждый из которых отвечает за отдельный слой: <code>config</code>, <code>db</code>, <code>repository</code>, <code>service</code>, <code>http</code> и <code>auth</code>.</p>
+
+  <h3>2.2 Что такое SQLite3 в этом проекте</h3>
+  <p>SQLite отличается от PostgreSQL или MySQL тем, что база данных хранится в <strong>одном файле</strong>. Нет отдельного серверного процесса БД. Go-приложение открывает файл <code>transport_auth.db</code> и работает с ним через SQL.</p>
+  <div class="note">
+    <strong>Главная идея SQLite:</strong> база данных — это обычный файл, но с внутренней структурой таблиц, индексов и транзакций.
+  </div>
+  <p>Для локальных и учебных проектов это удобно: не нужен отдельный сервер базы, все просто переносится в Docker, а файл можно открыть внешним SQLite-клиентом.</p>
+
+  <h3>2.3 Что такое REST API</h3>
+  <p>REST API — это набор HTTP endpoint'ов. Например, <code>GET /api/v1/cards</code> возвращает список карт, а <code>POST /api/v1/auth/login</code> выполняет вход.</p>
+
+  <h3>2.4 Что такое JWT</h3>
+  <p>JWT — это подписанный токен, который сервер выдает после логина. Потом клиент не пересылает логин и пароль в каждом запросе, а просто отправляет:</p>
+  <pre>Authorization: Bearer &lt;token&gt;</pre>
+  <p>Сервер проверяет подпись токена и извлекает из него роль: <code>admin</code>, <code>user</code> или <code>terminal</code>.</p>
+
+  <h3>2.5 Почему поверх Go стоит Nginx</h3>
+  <p>Go-сервер слушает обычный HTTP-порт внутри контейнера, а Nginx принимает внешний HTTPS-трафик на <code>8888</code>. Так проще работать с TLS, сертификатами и reverse proxy.</p>
+
+  <h2>3. Структура проекта</h2>
+  <table>
+    <thead>
+      <tr><th>Путь</th><th>Назначение</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>go.mod</code></td><td>Описание Go-модуля и зависимостей.</td></tr>
+      <tr><td><code>cmd/server/main.go</code></td><td>Точка входа, собирает приложение и запускает HTTP сервер.</td></tr>
+      <tr><td><code>internal/config</code></td><td>Чтение env-переменных и формирование конфигурации.</td></tr>
+      <tr><td><code>internal/db</code></td><td>Открытие SQLite и выполнение миграций <code>goose</code>.</td></tr>
+      <tr><td><code>internal/model</code></td><td>Доменные сущности и общие структуры.</td></tr>
+      <tr><td><code>internal/auth</code></td><td>Bcrypt и JWT.</td></tr>
+      <tr><td><code>internal/repository</code></td><td>Все SQL-операции и транзакции.</td></tr>
+      <tr><td><code>internal/service</code></td><td>Бизнес-логика поверх repository.</td></tr>
+      <tr><td><code>internal/http</code></td><td>Маршруты, DTO, middleware и handler'ы.</td></tr>
+      <tr><td><code>migrations</code></td><td>SQL-миграции и начальные данные.</td></tr>
+      <tr><td><code>docs/docs.go</code></td><td>Swagger-описание API.</td></tr>
+      <tr><td><code>build/nginx/nginx.conf</code></td><td>Конфигурация Nginx.</td></tr>
+      <tr><td><code>build/entrypoint.sh</code></td><td>Старт контейнера, TLS и процессы.</td></tr>
+      <tr><td><code>Dockerfile</code>, <code>docker-compose.yml</code></td><td>Сборка и запуск контейнера.</td></tr>
+      <tr><td><code>internal/*_test.go</code></td><td>Тесты логики, API и БД.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>4. Как проходит запрос через систему</h2>
+  <h3>4.1 Общий путь HTTP запроса</h3>
+  <ol>
+    <li>Клиент обращается к <code>https://localhost:8888/api/v1/...</code>.</li>
+    <li>Nginx принимает HTTPS и проксирует запрос на Go-сервер <code>127.0.0.1:8080</code>.</li>
+    <li>Gin router находит нужный маршрут.</li>
+    <li>Если endpoint защищенный, сначала срабатывает JWT middleware.</li>
+    <li>Handler читает JSON, query-параметры и path-параметры.</li>
+    <li>Handler вызывает service или repository.</li>
+    <li>Repository выполняет SQL против SQLite.</li>
+    <li>Результат возвращается обратно как JSON.</li>
+  </ol>
+
+  <h3>4.2 Путь запроса авторизации платежа</h3>
+  <ol>
+    <li>Терминал логинится через <code>POST /api/v1/terminal/auth/login</code>.</li>
+    <li>Получает JWT с ролью <code>terminal</code>.</li>
+    <li>Вызывает <code>POST /api/v1/terminal/transactions/authorize</code>.</li>
+    <li>Middleware проверяет токен и роль.</li>
+    <li>Handler читает <code>card_number</code>, <code>amount</code>, <code>terminal_serial</code>.</li>
+    <li>Service проверяет, что сумма больше нуля.</li>
+    <li>Repository открывает SQL-транзакцию.</li>
+    <li>Проверяется терминал, карта, блокировка и баланс.</li>
+    <li>Если денег хватает, баланс уменьшается и создается запись в <code>transactions</code>.</li>
+    <li>Клиент получает ответ <code>approved</code> или <code>declined</code>.</li>
+  </ol>
+
+  <h2>5. Подробно по файлам</h2>
+
+  <h3 class="path">go.mod</h3>
+  <p>Это файл описания Go-модуля. Он нужен Go-командам, чтобы понимать имя модуля и зависимости. Здесь зафиксированы <code>gin</code>, <code>jwt</code>, <code>go-sqlite3</code>, <code>goose</code>, <code>swaggo</code> и <code>x/crypto</code>.</p>
+
+  <h3 class="path">cmd/server/main.go</h3>
+  <p>Это главный файл приложения. Он оркестрирует запуск: читает конфиг, открывает SQLite, запускает миграции, собирает repository и service-слои, создает router и стартует HTTP-сервер.</p>
+  <div class="tip">
+    Хороший признак качественного <code>main.go</code>: в нем почти нет предметной логики. Он должен “собирать” приложение, а не принимать бизнес-решения.
+  </div>
+
+  <h3 class="path">internal/config/config.go</h3>
+  <p>Читает env-переменные и формирует структуру <code>Config</code>. Это позволяет централизованно управлять настройками и иметь значения по умолчанию.</p>
+
+  <h3 class="path">internal/db/sqlite.go</h3>
+  <p>Открывает SQLite и строит DSN. Здесь включаются внешние ключи, задается <code>busy_timeout</code> и ограничивается количество соединений через <code>SetMaxOpenConns(1)</code>.</p>
+  <div class="warn">
+    Для SQLite это очень важная тонкость: база файловая, а не сетевой сервер, поэтому модель одновременных соединений у нее другая.
+  </div>
+
+  <h3 class="path">internal/db/migrate.go</h3>
+  <p>Обертка над <code>goose</code>. Задает диалект <code>sqlite3</code> и применяет миграции вверх.</p>
+
+  <h3 class="path">migrations/00001_init.sql</h3>
+  <p>Создает таблицы <code>users</code>, <code>terminals</code>, <code>keys</code>, <code>cards</code>, <code>transactions</code>, а также индексы. Здесь же описаны внешние ключи.</p>
+
+  <h3 class="path">migrations/00002_seed.sql</h3>
+  <p>Заполняет базу начальными данными: администратор, оператор, два терминала, два ключа и несколько карт. Seed сделан идемпотентным через <code>WHERE NOT EXISTS</code>.</p>
+
+  <h3 class="path">internal/model/models.go</h3>
+  <p>Содержит доменные структуры проекта: <code>User</code>, <code>Terminal</code>, <code>Key</code>, <code>Card</code>, <code>Transaction</code>, <code>Claims</code> и <code>AuthorizationResult</code>.</p>
+  <p>Важно, что чувствительные поля вроде <code>PasswordHash</code> не сериализуются в JSON.</p>
+
+  <h3 class="path">internal/auth/password.go</h3>
+  <p>Две функции: хэширование и проверка паролей через bcrypt. Это стандартный и правильный способ хранить пароли в backend-проектах.</p>
+
+  <h3 class="path">internal/auth/jwt.go</h3>
+  <p>Отвечает за создание и разбор JWT. Здесь хранится секрет подписи, а также встроены стандартные claims: subject, issued at и expires at.</p>
+
+  <h3 class="path">internal/service/errors.go</h3>
+  <p>Небольшой файл с общими ошибками service-слоя. Это удобно, потому что handler'ы могут понимать смысл ошибки и выбирать правильный HTTP-код.</p>
+
+  <h3 class="path">internal/service/auth_service.go</h3>
+  <p>Описывает прикладную логику логина пользователей и терминалов.</p>
+  <ul>
+    <li>ищет сущность по логину через repository;</li>
+    <li>сравнивает пароль с bcrypt-хэшем;</li>
+    <li>выдает JWT с нужной ролью;</li>
+    <li>для терминала дополнительно проверяет <code>IsActive</code>.</li>
+  </ul>
+  <p>Это пример правильного разделения слоев: логика входа лежит не в router и не в repository, а в service.</p>
+
+  <h3 class="path">internal/service/user_service.go</h3>
+  <p>Здесь находится логика пользователей поверх простого SQL.</p>
+  <ul>
+    <li><code>EnsureAdmin()</code> гарантирует существование администратора при старте;</li>
+    <li><code>Create()</code> хэширует пароль перед сохранением;</li>
+    <li><code>Update()</code> сохраняет старый хэш, если новый пароль не передан.</li>
+  </ul>
+  <div class="tip">
+    Это важная тонкость: пустая строка не должна превращаться в новый пароль. Иначе обновление профиля случайно “сбросит” пароль.
+  </div>
+
+  <h3 class="path">internal/service/terminal_service.go</h3>
+  <p>Логика терминалов похожа на пользователей, но дополнительно включает авторизацию платежа. Перед передачей управления в repository идет валидация суммы: платеж с нулевой или отрицательной суммой должен быть отклонен.</p>
+
+  <h3 class="path">internal/http/dto/dto.go</h3>
+  <p>Это набор HTTP DTO: входных и выходных структур API.</p>
+  <h4>Почему DTO отделены от моделей</h4>
+  <ul>
+    <li>HTTP-контракт не обязан совпадать с внутренней моделью;</li>
+    <li>у DTO есть теги валидации <code>binding:"required"</code>;</li>
+    <li>так проще скрывать внутренние поля и аккуратно работать с nullable значениями.</li>
+  </ul>
+  <h4>Тонкость с <code>*bool</code> для <code>is_active</code></h4>
+  <p>Для терминалов поле <code>IsActive</code> сделано указателем. Так код отличает “поле не пришло” от “поле пришло и равно <code>false</code>”. Для API обновлений это очень важно.</p>
+
+  <h3 class="path">internal/http/middleware/auth.go</h3>
+  <p>Middleware выполняется до handler'а.</p>
+  <h4>Что делает <code>Authenticate()</code></h4>
+  <ol>
+    <li>читает заголовок <code>Authorization</code>;</li>
+    <li>требует префикс <code>Bearer </code>;</li>
+    <li>разбирает JWT;</li>
+    <li>кладет claims в context запроса.</li>
+  </ol>
+  <h4>Что делает <code>RequireRoles()</code></h4>
+  <p>Проверяет, что роль текущего токена входит в список разрешенных. Иначе сразу отвечает <code>403 Forbidden</code>.</p>
+  <div class="warn">
+    Частая ошибка при тестировании API: отправить только токен без слова <code>Bearer</code>. В таком случае middleware отвечает <code>missing bearer token</code>.
+  </div>
+
+  <h3 class="path">internal/http/router.go</h3>
+  <p>Здесь описываются все маршруты приложения.</p>
+  <ul>
+    <li>публичные маршруты: <code>/health</code>, логин, Swagger;</li>
+    <li>защищенные маршруты: CRUD и terminal API.</li>
+  </ul>
+  <p>Router задает крупные рамки доступа: кто вообще может проходить к определенной группе endpoint'ов. Более тонкие проверки происходят в handler'ах.</p>
+
+  <h3 class="path">internal/http/handler/handler.go</h3>
+  <p>Это основной прикладной HTTP-файл. Здесь каждая функция соответствует одному endpoint'у.</p>
+  <h4>Общий шаблон handler'а</h4>
+  <ol>
+    <li>прочитать входной JSON, query или path;</li>
+    <li>провалидировать данные;</li>
+    <li>проверить права доступа;</li>
+    <li>вызвать service или repository;</li>
+    <li>преобразовать ошибку в корректный HTTP-ответ;</li>
+    <li>вернуть JSON.</li>
+  </ol>
+  <h4>Особенно важные места</h4>
+  <ul>
+    <li><code>ListUsers</code> доступен только администратору;</li>
+    <li><code>GetUser</code>, <code>UpdateUser</code>, <code>DeleteUser</code> позволяют обычному пользователю работать только со своей учеткой;</li>
+    <li>операции с ключами ограничены администратором;</li>
+    <li><code>UpdateTerminal</code> сначала читает текущий терминал, чтобы не потерять значение <code>is_active</code>, если новое не прислали;</li>
+    <li><code>writeError()</code> формирует единый JSON-формат ошибок.</li>
+  </ul>
+
+  <h3 class="path">internal/repository/repository.go</h3>
+  <p>Это главный SQL-слой. В нем сосредоточен весь доступ к данным.</p>
+  <h4>Что в нем есть</h4>
+  <ul>
+    <li>структура <code>Repository</code> с <code>*sql.DB</code>;</li>
+    <li>структуры фильтров для списков;</li>
+    <li>параметры create/update операций;</li>
+    <li>CRUD по всем таблицам;</li>
+    <li>транзакционная авторизация платежа;</li>
+    <li><code>scan...</code> функции для чтения строк БД в Go-структуры.</li>
+  </ul>
+  <h4>Почему здесь отдельные scan-функции</h4>
+  <p>SQLite часто возвращает nullable-поля через <code>sql.NullString</code> и <code>sql.NullInt64</code>, а время приходит строкой. Чтобы не размазывать конвертацию по всему проекту, repository делает это централизованно.</p>
+  <h4>Что делает <code>AuthorizePayment()</code></h4>
+  <ol>
+    <li>открывает SQL-транзакцию;</li>
+    <li>проверяет терминал и его активность;</li>
+    <li>проверяет карту;</li>
+    <li>проверяет блокировку и баланс;</li>
+    <li>при успехе уменьшает баланс;</li>
+    <li>записывает транзакцию;</li>
+    <li>делает commit.</li>
+  </ol>
+  <div class="note">
+    Это центральная точка проекта с точки зрения консистентности данных. Списание денег и запись транзакции должны происходить вместе, поэтому тут обязательно используется транзакция БД.
+  </div>
+
+  <h3 class="path">docs/docs.go</h3>
+  <p>Это ручное Swagger-описание API в формате OpenAPI 2.0. Здесь перечислены пути, схемы запросов, схемы ответов и security definition для Bearer-токена.</p>
+  <p>Плюс такого подхода — полная прозрачность. Минус — спецификацию нужно обновлять вручную.</p>
+
+  <h3 class="path">build/nginx/nginx.conf</h3>
+  <p>Nginx принимает HTTPS на порту <code>8888</code>, использует TLS-сертификат и проксирует <code>/api/v1/</code> на локальный Go-сервер <code>127.0.0.1:8080</code>.</p>
+  <p>Корневой путь перенаправляется на Swagger. Это удобно для демонстрации проекта.</p>
+
+  <h3 class="path">build/entrypoint.sh</h3>
+  <p>Это скрипт запуска контейнера. Он:</p>
+  <ol>
+    <li>готовит директории;</li>
+    <li>генерирует self-signed сертификат, если внешний не смонтирован;</li>
+    <li>запускает Go-сервер;</li>
+    <li>запускает Nginx;</li>
+    <li>следит за завершением процессов и корректно их останавливает.</li>
+  </ol>
+
+  <h3 class="path">Dockerfile</h3>
+  <p>Dockerfile использует multi-stage build.</p>
+  <ul>
+    <li>на стадии builder компилируется Go-бинарник;</li>
+    <li>на финальной стадии собирается минимальный runtime-образ с Nginx и бинарником приложения.</li>
+  </ul>
+  <p>Это делает финальный образ меньше и чище.</p>
+
+  <h3 class="path">docker-compose.yml</h3>
+  <p>Compose-файл задает локальный запуск проекта: порт, env, bind mount для БД и, при необходимости, монтирование локальных сертификатов.</p>
+
+  <h3 class="path">README.md</h3>
+  <p>README содержит краткую инструкцию по запуску и примеры запросов. Это короткая практическая документация, а не глубокий учебный разбор.</p>
+
+  <h3 class="path">internal/testutil/testapp.go</h3>
+  <p>Поднимает test app на in-memory SQLite, применяет миграции и создает готовый набор зависимостей для тестов.</p>
+
+  <h3 class="path">internal/service/auth_service_test.go</h3>
+  <p>Проверяет сервисную логику логина пользователя и терминала.</p>
+
+  <h3 class="path">internal/repository/repository_test.go</h3>
+  <p>Проверяет CRUD и транзакционное списание средств. Это особенно полезно для самой рискованной части проекта — SQL-транзакций.</p>
+
+  <h3 class="path">internal/http/router_test.go</h3>
+  <p>Проверяет API целиком: логин, права доступа, terminal API и доступность Swagger.</p>
+
+  <h2>6. Как устроена база данных</h2>
+  <h3>6.1 Таблица users</h3>
+  <p>Хранит сотрудников системы: логин, имя, bcrypt-хэш пароля, флаг администратора, даты создания и обновления.</p>
+
+  <h3>6.2 Таблица terminals</h3>
+  <p>Описывает терминалы оплаты. У терминала есть и серийный номер, и логин/пароль. Это значит, что терминал рассматривается как полноценный аутентифицируемый субъект.</p>
+
+  <h3>6.3 Таблица keys</h3>
+  <p>Содержит ключи, связанные с картами. Один ключ может использоваться несколькими картами, поэтому в таблице <code>cards</code> хранится <code>key_id</code>.</p>
+
+  <h3>6.4 Таблица cards</h3>
+  <p>Хранит номер карты, баланс, флаг блокировки, владельца, ключ и дату окончания действия.</p>
+
+  <h3>6.5 Таблица transactions</h3>
+  <p>Содержит сумму, статус, reason code, дату авторизации и ссылки на карту и терминал. Здесь хранятся как успешные, так и отклоненные попытки.</p>
+
+  <h3>6.6 Почему SQLite требует аккуратности с типами</h3>
+  <p>SQLite намного менее строгая по типам, чем многие серверные СУБД. В этом проекте это особенно заметно на времени и булевых значениях:</p>
+  <ul>
+    <li>булевы флаги хранятся как <code>INTEGER</code> 0/1;</li>
+    <li>даты и время хранятся как <code>TEXT</code>;</li>
+    <li>nullable поля в Go читаются через <code>sql.NullString</code> и <code>sql.NullInt64</code>.</li>
+  </ul>
+  <p>Именно поэтому repository содержит отдельный код для парсинга времени и nullable-полей.</p>
+
+  <h2>7. Как устроены роли и права доступа</h2>
+  <table>
+    <thead>
+      <tr><th>Роль</th><th>Права</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>admin</code></td><td>Полный доступ ко всем таблицам, включая пользователей и ключи.</td></tr>
+      <tr><td><code>user</code></td><td>CRUD для терминалов, карт и транзакций; доступ только к своей записи пользователя; без прав на изменение ключей и чужих пользователей.</td></tr>
+      <tr><td><code>terminal</code></td><td>Только terminal API: получение ключей и авторизация платежей.</td></tr>
+    </tbody>
+  </table>
+  <p>Права проверяются в два слоя:</p>
+  <ol>
+    <li>router/middleware ограничивает маршрут по роли;</li>
+    <li>handler делает точную предметную проверку, например “можно редактировать только самого себя”.</li>
+  </ol>
+
+  <h2>8. Тонкости и подводные камни проекта</h2>
+  <h3>8.1 SQLite и параллелизм</h3>
+  <p>SQLite — файловая БД, поэтому слишком много одновременных соединений часто приводит к блокировкам. Именно поэтому в проекте выставлено <code>SetMaxOpenConns(1)</code>.</p>
+
+  <h3>8.2 Foreign keys в SQLite</h3>
+  <p>В SQLite ограничения внешних ключей нужно включать явно. Если забыть <code>_foreign_keys=on</code>, схема формально будет содержать foreign key, но реально ограничение работать не будет.</p>
+
+  <h3>8.3 DTO против моделей</h3>
+  <p>Если использовать одни и те же структуры и для БД, и для HTTP, код быстро начинает “течь”: легко случайно отдать пароль, трудно корректно обрабатывать nullable поля, сложнее менять API. Разделение на model и DTO здесь сделано правильно.</p>
+
+  <h3>8.4 Bearer-префикс</h3>
+  <p>JWT должен передаваться как <code>Authorization: Bearer &lt;token&gt;</code>. Без этого middleware считает, что токена нет.</p>
+
+  <h3>8.5 Self-signed сертификат и mkcert</h3>
+  <p>Если контейнер не видит смонтированные сертификаты, <code>entrypoint.sh</code> генерирует self-signed сертификат через <code>openssl</code>. Браузер ему не доверяет. Если использовать <code>mkcert</code>, браузер перестанет ругаться только после установки корневого CA <code>mkcert</code> в хранилище доверенных сертификатов системы.</p>
+
+  <h3>8.6 Почему часть CRUD идет прямо в repository</h3>
+  <p>В проекте некоторые простые CRUD handler'ы работают с repository напрямую. Для учебного проекта это нормально. Когда бизнес-правил становится больше, такие операции обычно переносят в service-слой.</p>
+
+  <h3>8.7 Почему Swagger описан вручную</h3>
+  <p>Ручная спецификация понятна и прозрачна новичку, но требует дисциплины: если меняется API, нужно обновить и <code>docs/docs.go</code>.</p>
+
+  <h2>9. Как проект можно улучшать дальше</h2>
+  <ul>
+    <li>разбить repository на несколько файлов по сущностям;</li>
+    <li>вынести больше логики из handler в service;</li>
+    <li>добавить refresh tokens;</li>
+    <li>расширить модель транзакций возвратами и реверсами;</li>
+    <li>добавить structured logging;</li>
+    <li>добавить больше тестов на edge cases;</li>
+    <li>перейти с ручного Swagger на генерируемый.</li>
+  </ul>
+
+  <h2>10. Как самому сделать аналогичный проект с нуля</h2>
+  <ol>
+    <li>Выписать сущности и связи базы данных.</li>
+    <li>Сделать SQL-миграции схемы.</li>
+    <li>Описать Go-модели.</li>
+    <li>Сделать конфигурацию и модуль открытия БД.</li>
+    <li>Написать repository с CRUD.</li>
+    <li>Добавить auth: bcrypt и JWT.</li>
+    <li>Добавить service-слой.</li>
+    <li>Добавить router, DTO, middleware и handler'ы.</li>
+    <li>Подключить Swagger.</li>
+    <li>Собрать все в Docker и поставить Nginx перед приложением.</li>
+    <li>После этого закрыть проект тестами.</li>
+  </ol>
+
+  <div class="tip">
+    Самая полезная стратегия для обучения: не пытаться сделать все сразу. Сначала заставьте работать одну вертикаль целиком, например “логин пользователя” или “авторизация платежа”. Потом уже наращивайте CRUD и инфраструктуру.
+  </div>
+
+  <h2>11. Итог</h2>
+  <p>Этот проект хорошо подходит для изучения backend-разработки, потому что в нем есть почти все базовые слои реальной системы:</p>
+  <ul>
+    <li>конфигурация;</li>
+    <li>база данных и миграции;</li>
+    <li>доменные модели;</li>
+    <li>repository и service слои;</li>
+    <li>HTTP API и DTO;</li>
+    <li>JWT-аутентификация и роли;</li>
+    <li>Swagger;</li>
+    <li>Docker и HTTPS через Nginx.</li>
+  </ul>
+  <p>Если вы поймете этот проект по слоям и по файлам, то уже сможете собрать аналогичный сервис самостоятельно и адаптировать его под свою предметную область.</p>
+
+  <p class="small">Документ создан как учебное пособие по проекту transport-auth.</p>
+</body>
+</html>

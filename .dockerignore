@@ -1,0 +1,7 @@
+.git
+.gocache
+.gomodcache
+.tmp
+data
+*.db
+*.log
