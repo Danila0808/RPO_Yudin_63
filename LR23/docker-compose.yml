@@ -1,0 +1,20 @@
+services:
+  transport-auth:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "8888:8888"
+    environment:
+      JWT_SECRET: "change-me-super-secret"
+      INITIAL_ADMIN_LOGIN: "admin"
+      INITIAL_ADMIN_NAME: "Administrator"
+      INITIAL_ADMIN_PASSWORD: "admin123"
+      DB_PATH: "/data/transport_auth.db"
+      MIGRATIONS_DIR: "/app/migrations"
+      TLS_CERT_PATH: "/etc/nginx/certs/localhost.crt"
+      TLS_KEY_PATH: "/etc/nginx/certs/localhost.key"
+    volumes:
+      - ./backend/data:/data
+      - ./backend/certs/localhost.crt:/etc/nginx/certs/localhost.crt:ro
+      - ./backend/certs/localhost.key:/etc/nginx/certs/localhost.key:ro

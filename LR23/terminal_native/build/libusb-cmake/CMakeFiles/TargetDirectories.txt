@@ -1,0 +1,7 @@
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/usb-1.0.dir
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/edit_cache.dir
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/rebuild_cache.dir
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/list_install_components.dir
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/install.dir
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/install/local.dir
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/install/strip.dir

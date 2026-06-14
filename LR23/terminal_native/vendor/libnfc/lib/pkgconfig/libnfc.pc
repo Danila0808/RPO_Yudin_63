@@ -1,0 +1,11 @@
+prefix=/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/vendor/libnfc
+exec_prefix=/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/vendor/libnfc
+libdir=/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/vendor/libnfc/lib
+includedir=/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/vendor/libnfc/include
+
+Name: libnfc
+Description: Near Field Communication (NFC) library
+Version: 1.8.0
+Requires: libusb
+Libs: -L${libdir} -lnfc
+Cflags: -I${includedir}

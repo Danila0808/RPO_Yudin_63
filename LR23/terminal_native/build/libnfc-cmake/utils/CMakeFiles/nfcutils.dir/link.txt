@@ -1,0 +1,2 @@
+/usr/bin/ar qc libnfcutils.a "CMakeFiles/nfcutils.dir/nfc-utils.c.o"
+/usr/bin/ranlib libnfcutils.a

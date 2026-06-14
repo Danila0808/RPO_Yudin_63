@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libnfc-cmake/cmake_install.cmake",
+		"/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libnfc-cmake/libnfc/cmake_install.cmake",
+		"/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libnfc-cmake/include/cmake_install.cmake",
+		"/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libnfc-cmake/include/nfc/cmake_install.cmake",
+		"/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libnfc-cmake/utils/cmake_install.cmake",
+		"/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libnfc-cmake/examples/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

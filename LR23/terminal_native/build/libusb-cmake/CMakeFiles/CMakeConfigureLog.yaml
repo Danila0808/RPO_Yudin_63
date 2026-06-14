@@ -1,0 +1,1653 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    searched_directories:
+      - "/usr/local/bin/uname"
+      - "/System/Cryptexes/App/usr/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      The system is: Darwin - 25.2.0 - arm64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    searched_directories:
+      - "/usr/local/bin/gmake"
+      - "/System/Cryptexes/App/usr/bin/gmake"
+      - "/usr/bin/gmake"
+      - "/bin/gmake"
+      - "/usr/sbin/gmake"
+      - "/sbin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/gmake"
+      - "/opt/pmk/env/global/bin/gmake"
+      - "/opt/homebrew/bin/gmake"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/gmake"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/gmake"
+      - "/usr/local/bin/make"
+      - "/System/Cryptexes/App/usr/bin/make"
+    found: "/usr/bin/make"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:64 (_cmake_find_compiler)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER"
+    description: "C compiler"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "cc"
+      - "gcc"
+      - "cl"
+      - "bcc"
+      - "xlc"
+      - "icx"
+      - "clang"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    searched_directories:
+      - "/usr/local/bin/cc"
+      - "/System/Cryptexes/App/usr/bin/cc"
+    found: "/usr/bin/cc"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/opt/homebrew/share/cmake/Modules/"
+    found: "/opt/homebrew/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is AppleClang, found in:
+        /Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/4.3.3/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:296 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Detecting C compiler apple sysroot: "/usr/bin/cc" "-E" "apple-sdk.c"
+        # 1 "apple-sdk.c"
+        # 1 "<built-in>" 1
+        # 1 "<built-in>" 3
+        # 466 "<built-in>" 3
+        # 1 "<command line>" 1
+        # 1 "<built-in>" 2
+        # 1 "apple-sdk.c" 2
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 1 3 4
+        # 89 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 90 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/TargetConditionals.h" 1 3 4
+        # 91 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 207 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+        # 196 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 197 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 33 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 2 3 4
+        # 198 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 1 3 4
+        # 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 35 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 2 3 4
+        # 199 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 208 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 2 "apple-sdk.c" 2
+        
+        
+      Found apple sysroot: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    searched_directories:
+      - "/usr/bin/objcopy"
+      - "/usr/local/bin/objcopy"
+      - "/System/Cryptexes/App/usr/bin/objcopy"
+      - "/bin/objcopy"
+      - "/usr/sbin/objcopy"
+      - "/sbin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/objcopy"
+      - "/opt/pmk/env/global/bin/objcopy"
+      - "/opt/homebrew/bin/objcopy"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/objcopy"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/objcopy"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    searched_directories:
+      - "/usr/bin/readelf"
+      - "/usr/local/bin/readelf"
+      - "/System/Cryptexes/App/usr/bin/readelf"
+      - "/bin/readelf"
+      - "/usr/sbin/readelf"
+      - "/sbin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/readelf"
+      - "/opt/pmk/env/global/bin/readelf"
+      - "/opt/homebrew/bin/readelf"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/readelf"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/readelf"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    searched_directories:
+      - "/usr/bin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/System/Cryptexes/App/usr/bin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/sbin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/dlltool"
+      - "/opt/pmk/env/global/bin/dlltool"
+      - "/opt/homebrew/bin/dlltool"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/dlltool"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    searched_directories:
+      - "/usr/bin/addr2line"
+      - "/usr/local/bin/addr2line"
+      - "/System/Cryptexes/App/usr/bin/addr2line"
+      - "/bin/addr2line"
+      - "/usr/sbin/addr2line"
+      - "/sbin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/addr2line"
+      - "/opt/pmk/env/global/bin/addr2line"
+      - "/opt/homebrew/bin/addr2line"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/addr2line"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/addr2line"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/System/Cryptexes/App/usr/bin/tapi"
+      - "/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/tapi"
+      - "/opt/pmk/env/global/bin/tapi"
+      - "/opt/homebrew/bin/tapi"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/tapi"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "terminal_native/vendor/libusb-cmake"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Platform/Darwin.cmake:66 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake:32 (include)"
+      - "CMakeLists.txt:15 (project)"
+    mode: "program"
+    variable: "CMAKE_INSTALL_NAME_TOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "install_name_tool"
+    candidate_directories:
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/pmk/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr/"
+      - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64/"
+    searched_directories:
+      - "/usr/local/bin/install_name_tool"
+      - "/System/Cryptexes/App/usr/bin/install_name_tool"
+    found: "/usr/bin/install_name_tool"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/pmk/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/bogdanbarabanov/.codex/tmp/arg0/codex-arg0zyqssr"
+        - "/Users/bogdanbarabanov/.vscode/extensions/openai.chatgpt-26.519.32039/bin/macos-aarch64"
+      CMAKE_INSTALL_PREFIX: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/vendor/libusb-cmake"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:15 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-Emkmpp"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-Emkmpp"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-Emkmpp'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_5e02f/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_5e02f.dir/build.make CMakeFiles/cmTC_5e02f.dir/build
+        Building C object CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -Wl,-v -MD -MT CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+        Apple clang version 17.0.0 (clang-1700.6.3.2)
+        Target: arm64-apple-darwin25.2.0
+        Thread model: posix
+        InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+        clang: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
+         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb "-fdebug-compilation-dir=/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-Emkmpp" -target-linker-version 1230.1 -v "-fcoverage-compilation-dir=/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-Emkmpp" -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/17/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+        clang -cc1 version 17.0.0 (clang-1700.6.3.2) default target arm64-apple-darwin25.2.0
+        ignoring nonexistent directory "/usr/local/include"
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /Library/Developer/CommandLineTools/usr/lib/clang/17/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
+         /Library/Developer/CommandLineTools/usr/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)
+        End of search list.
+        Linking C executable cmTC_5e02f
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5e02f.dir/link.txt --verbose=1
+        Apple clang version 17.0.0 (clang-1700.6.3.2)
+        Target: arm64-apple-darwin25.2.0
+        Thread model: posix
+        InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_5e02f -L/usr/local/lib -v CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
+        @(#)PROGRAM:ld PROJECT:ld-1230.1
+        BUILD 06:36:05 Dec  2 2025
+        configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
+        will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
+        LTO support using: LLVM version 17.0.0 (static support for 29, runtime is 29)
+        TAPI support using: Apple TAPI version 17.0.0 (tapi-1700.3.8)
+        Library search paths:
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift
+        Framework search paths:
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o -o cmTC_5e02f
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:122 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Effective list of requested architectures (possibly empty)  : ""
+      Effective list of architectures found in the ABI info binary: "arm64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/Library/Developer/CommandLineTools/usr/lib/clang/17/include]
+          add: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+          add: [/Library/Developer/CommandLineTools/usr/include]
+        end of search list found
+        collapse include dir [/Library/Developer/CommandLineTools/usr/lib/clang/17/include] ==> [/Library/Developer/CommandLineTools/usr/lib/clang/17/include]
+        collapse include dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        collapse include dir [/Library/Developer/CommandLineTools/usr/include] ==> [/Library/Developer/CommandLineTools/usr/include]
+        implicit include dirs: [/Library/Developer/CommandLineTools/usr/lib/clang/17/include;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include;/Library/Developer/CommandLineTools/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-Emkmpp']
+        ignore line: []
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_5e02f/fast]
+        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_5e02f.dir/build.make CMakeFiles/cmTC_5e02f.dir/build]
+        ignore line: [Building C object CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -Wl -v -MD -MT CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Apple clang version 17.0.0 (clang-1700.6.3.2)]
+        ignore line: [Target: arm64-apple-darwin25.2.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
+        ignore line: [clang: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
+        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb "-fdebug-compilation-dir=/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-Emkmpp" -target-linker-version 1230.1 -v "-fcoverage-compilation-dir=/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-Emkmpp" -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/17/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [clang -cc1 version 17.0.0 (clang-1700.6.3.2) default target arm64-apple-darwin25.2.0]
+        ignore line: [ignoring nonexistent directory "/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /Library/Developer/CommandLineTools/usr/lib/clang/17/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        ignore line: [ /Library/Developer/CommandLineTools/usr/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)]
+        ignore line: [End of search list.]
+        ignore line: [Linking C executable cmTC_5e02f]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5e02f.dir/link.txt --verbose=1]
+        ignore line: [Apple clang version 17.0.0 (clang-1700.6.3.2)]
+        ignore line: [Target: arm64-apple-darwin25.2.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
+        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_5e02f -L/usr/local/lib -v CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+          arg [/Library/Developer/CommandLineTools/usr/bin/ld] ==> ignore
+          arg [-demangle] ==> ignore
+          arg [-lto_library] ==> ignore, skip following value
+          arg [/Library/Developer/CommandLineTools/usr/lib/libLTO.dylib] ==> skip value of -lto_library
+          arg [-dynamic] ==> ignore
+          arg [-arch] ==> ignore
+          arg [arm64] ==> ignore
+          arg [-platform_version] ==> ignore
+          arg [macos] ==> ignore
+          arg [26.0.0] ==> ignore
+          arg [26.2] ==> ignore
+          arg [-syslibroot] ==> ignore
+          arg [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk] ==> ignore
+          arg [-mllvm] ==> ignore
+          arg [-enable-linkonceodr-outlining] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_5e02f] ==> ignore
+          arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_5e02f.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lSystem] ==> lib [System]
+          arg [/Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a] ==> lib [/Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+        linker tool for 'C': /Library/Developer/CommandLineTools/usr/bin/ld
+        Library search paths: [;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift]
+        Framework search paths: [;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+        remove lib [System]
+        remove lib [/Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+        collapse library dir [/usr/local/lib] ==> [/usr/local/lib]
+        collapse library dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        collapse library dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift]
+        collapse framework dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: [/usr/local/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift]
+        implicit fwks: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Running the C compiler's linker: "/Library/Developer/CommandLineTools/usr/bin/ld" "-v"
+      @(#)PROGRAM:ld PROJECT:ld-1230.1
+      BUILD 06:36:05 Dec  2 2025
+      configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
+      will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
+      LTO support using: LLVM version 17.0.0 (static support for 29, runtime is 29)
+      TAPI support using: Apple TAPI version 17.0.0 (tapi-1700.3.8)
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "CMakeLists.txt:37 (check_function_exists)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Looking for clock_gettime"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-8NHDVc"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-8NHDVc"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CLOCK_GETTIME"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-8NHDVc'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_c9280/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_c9280.dir/build.make CMakeFiles/cmTC_c9280.dir/build
+        Building C object CMakeFiles/cmTC_c9280.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=clock_gettime -MD -MT CMakeFiles/cmTC_c9280.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_c9280.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_c9280.dir/CheckFunctionExists.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-8NHDVc/CheckFunctionExists.c"
+        Linking C executable cmTC_c9280
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c9280.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=clock_gettime CMakeFiles/cmTC_c9280.dir/CheckFunctionExists.c.o -o cmTC_c9280
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "CMakeLists.txt:38 (check_function_exists)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Looking for pthread_condattr_setclock"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-3MHO65"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-3MHO65"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_PTHREAD_CONDATTR_SETCLOCK"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-3MHO65'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_339fc/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_339fc.dir/build.make CMakeFiles/cmTC_339fc.dir/build
+        Building C object CMakeFiles/cmTC_339fc.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_condattr_setclock -MD -MT CMakeFiles/cmTC_339fc.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_339fc.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_339fc.dir/CheckFunctionExists.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-3MHO65/CheckFunctionExists.c"
+        Linking C executable cmTC_339fc
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_339fc.dir/link.txt --verbose=1
+        Undefined symbols for architecture arm64:
+          "_pthread_condattr_setclock", referenced from:
+              _main in CheckFunctionExists.c.o
+        ld: symbol(s) not found for architecture arm64
+        clang: error: linker command failed with exit code 1 (use -v to see invocation)
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_condattr_setclock CMakeFiles/cmTC_339fc.dir/CheckFunctionExists.c.o -o cmTC_339fc
+        make[1]: *** [cmTC_339fc] Error 1
+        make: *** [cmTC_339fc/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "CMakeLists.txt:39 (check_function_exists)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Looking for pthread_setname_np"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-b9ytL9"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-b9ytL9"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_PTHREAD_SETNAME_NP"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-b9ytL9'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_03aed/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_03aed.dir/build.make CMakeFiles/cmTC_03aed.dir/build
+        Building C object CMakeFiles/cmTC_03aed.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_setname_np -MD -MT CMakeFiles/cmTC_03aed.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_03aed.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_03aed.dir/CheckFunctionExists.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-b9ytL9/CheckFunctionExists.c"
+        Linking C executable cmTC_03aed
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_03aed.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_setname_np CMakeFiles/cmTC_03aed.dir/CheckFunctionExists.c.o -o cmTC_03aed
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "CMakeLists.txt:40 (check_function_exists)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Looking for pthread_threadid_np"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-4qeTXv"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-4qeTXv"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_PTHREAD_THREADID_NP"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-4qeTXv'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_dcc61/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_dcc61.dir/build.make CMakeFiles/cmTC_dcc61.dir/build
+        Building C object CMakeFiles/cmTC_dcc61.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pthread_threadid_np -MD -MT CMakeFiles/cmTC_dcc61.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_dcc61.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_dcc61.dir/CheckFunctionExists.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-4qeTXv/CheckFunctionExists.c"
+        Linking C executable cmTC_dcc61
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dcc61.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pthread_threadid_np CMakeFiles/cmTC_dcc61.dir/CheckFunctionExists.c.o -o cmTC_dcc61
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "CMakeLists.txt:41 (check_function_exists)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Looking for eventfd"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-TnuXlQ"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-TnuXlQ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_EVENTFD"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-TnuXlQ'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_514b2/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_514b2.dir/build.make CMakeFiles/cmTC_514b2.dir/build
+        Building C object CMakeFiles/cmTC_514b2.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=eventfd -MD -MT CMakeFiles/cmTC_514b2.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_514b2.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_514b2.dir/CheckFunctionExists.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-TnuXlQ/CheckFunctionExists.c"
+        Linking C executable cmTC_514b2
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_514b2.dir/link.txt --verbose=1
+        Undefined symbols for architecture arm64:
+          "_eventfd", referenced from:
+              _main in CheckFunctionExists.c.o
+        ld: symbol(s) not found for architecture arm64
+        clang: error: linker command failed with exit code 1 (use -v to see invocation)
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=eventfd CMakeFiles/cmTC_514b2.dir/CheckFunctionExists.c.o -o cmTC_514b2
+        make[1]: *** [cmTC_514b2] Error 1
+        make: *** [cmTC_514b2/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "CMakeLists.txt:42 (check_function_exists)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Looking for pipe2"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-DyTLp3"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-DyTLp3"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_PIPE2"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-DyTLp3'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_53457/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_53457.dir/build.make CMakeFiles/cmTC_53457.dir/build
+        Building C object CMakeFiles/cmTC_53457.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=pipe2 -MD -MT CMakeFiles/cmTC_53457.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_53457.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_53457.dir/CheckFunctionExists.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-DyTLp3/CheckFunctionExists.c"
+        Linking C executable cmTC_53457
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_53457.dir/link.txt --verbose=1
+        Undefined symbols for architecture arm64:
+          "_pipe2", referenced from:
+              _main in CheckFunctionExists.c.o
+        ld: symbol(s) not found for architecture arm64
+        clang: error: linker command failed with exit code 1 (use -v to see invocation)
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=pipe2 CMakeFiles/cmTC_53457.dir/CheckFunctionExists.c.o -o cmTC_53457
+        make[1]: *** [cmTC_53457] Error 1
+        make: *** [cmTC_53457/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "CMakeLists.txt:43 (check_function_exists)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Looking for syslog"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-bA3I84"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-bA3I84"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_SYSLOG"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-bA3I84'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_ac0f7/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_ac0f7.dir/build.make CMakeFiles/cmTC_ac0f7.dir/build
+        Building C object CMakeFiles/cmTC_ac0f7.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=syslog -MD -MT CMakeFiles/cmTC_ac0f7.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_ac0f7.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_ac0f7.dir/CheckFunctionExists.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-bA3I84/CheckFunctionExists.c"
+        Linking C executable cmTC_ac0f7
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ac0f7.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=syslog CMakeFiles/cmTC_ac0f7.dir/CheckFunctionExists.c.o -o cmTC_ac0f7
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckIncludeFiles.cmake:201 (try_compile)"
+      - "CMakeLists.txt:45 (check_include_files)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Looking for include file asm/types.h"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-uVTiza"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-uVTiza"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_ASM_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-uVTiza'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_edebc/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_edebc.dir/build.make CMakeFiles/cmTC_edebc.dir/build
+        Building C object CMakeFiles/cmTC_edebc.dir/HAVE_ASM_TYPES_H.c.o
+        /usr/bin/cc    -MD -MT CMakeFiles/cmTC_edebc.dir/HAVE_ASM_TYPES_H.c.o -MF CMakeFiles/cmTC_edebc.dir/HAVE_ASM_TYPES_H.c.o.d -o CMakeFiles/cmTC_edebc.dir/HAVE_ASM_TYPES_H.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-uVTiza/HAVE_ASM_TYPES_H.c"
+        /Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-uVTiza/HAVE_ASM_TYPES_H.c:2:10: fatal error: 'asm/types.h' file not found
+            2 | #include <asm/types.h>
+              |          ^~~~~~~~~~~~~
+        1 error generated.
+        make[1]: *** [CMakeFiles/cmTC_edebc.dir/HAVE_ASM_TYPES_H.c.o] Error 1
+        make: *** [cmTC_edebc/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckIncludeFiles.cmake:201 (try_compile)"
+      - "CMakeLists.txt:47 (check_include_files)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Looking for include file string.h"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-P3dUjs"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-P3dUjs"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_STRING_H"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-P3dUjs'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_f8c07/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_f8c07.dir/build.make CMakeFiles/cmTC_f8c07.dir/build
+        Building C object CMakeFiles/cmTC_f8c07.dir/HAVE_STRING_H.c.o
+        /usr/bin/cc    -MD -MT CMakeFiles/cmTC_f8c07.dir/HAVE_STRING_H.c.o -MF CMakeFiles/cmTC_f8c07.dir/HAVE_STRING_H.c.o.d -o CMakeFiles/cmTC_f8c07.dir/HAVE_STRING_H.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-P3dUjs/HAVE_STRING_H.c"
+        Linking C executable cmTC_f8c07
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f8c07.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_f8c07.dir/HAVE_STRING_H.c.o -o cmTC_f8c07
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckIncludeFiles.cmake:201 (try_compile)"
+      - "CMakeLists.txt:48 (check_include_files)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Looking for include file sys/time.h"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-tbCN66"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-tbCN66"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_SYS_TIME_H"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-tbCN66'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_0ff47/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_0ff47.dir/build.make CMakeFiles/cmTC_0ff47.dir/build
+        Building C object CMakeFiles/cmTC_0ff47.dir/HAVE_SYS_TIME_H.c.o
+        /usr/bin/cc    -MD -MT CMakeFiles/cmTC_0ff47.dir/HAVE_SYS_TIME_H.c.o -MF CMakeFiles/cmTC_0ff47.dir/HAVE_SYS_TIME_H.c.o.d -o CMakeFiles/cmTC_0ff47.dir/HAVE_SYS_TIME_H.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-tbCN66/HAVE_SYS_TIME_H.c"
+        Linking C executable cmTC_0ff47
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0ff47.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_0ff47.dir/HAVE_SYS_TIME_H.c.o -o cmTC_0ff47
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:50 (check_symbol_exists)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Looking for timerfd_create"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-wrNTVA"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-wrNTVA"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_TIMERFD"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-wrNTVA'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_5be2d/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_5be2d.dir/build.make CMakeFiles/cmTC_5be2d.dir/build
+        Building C object CMakeFiles/cmTC_5be2d.dir/CheckSymbolExists.c.o
+        /usr/bin/cc    -MD -MT CMakeFiles/cmTC_5be2d.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_5be2d.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_5be2d.dir/CheckSymbolExists.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-wrNTVA/CheckSymbolExists.c"
+        /Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-wrNTVA/CheckSymbolExists.c:2:10: fatal error: 'sys/timerfd.h' file not found
+            2 | #include <sys/timerfd.h>
+              |          ^~~~~~~~~~~~~~~
+        1 error generated.
+        make[1]: *** [CMakeFiles/cmTC_5be2d.dir/CheckSymbolExists.c.o] Error 1
+        make: *** [cmTC_5be2d/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:51 (check_symbol_exists)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Looking for nfds_t"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-BILwyi"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-BILwyi"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_NFDS_T"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-BILwyi'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_8ed55/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_8ed55.dir/build.make CMakeFiles/cmTC_8ed55.dir/build
+        Building C object CMakeFiles/cmTC_8ed55.dir/CheckSymbolExists.c.o
+        /usr/bin/cc    -MD -MT CMakeFiles/cmTC_8ed55.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_8ed55.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_8ed55.dir/CheckSymbolExists.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-BILwyi/CheckSymbolExists.c"
+        /Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-BILwyi/CheckSymbolExists.c:8:19: error: unexpected type name 'nfds_t': expected expression
+            8 |   return ((int*)(&nfds_t))[argc];
+              |                   ^
+        1 error generated.
+        make[1]: *** [CMakeFiles/cmTC_8ed55.dir/CheckSymbolExists.c.o] Error 1
+        make: *** [cmTC_8ed55/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckSourceCompiles.cmake:205 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckStructHasMember.cmake:161 (check_source_compiles)"
+      - "CMakeLists.txt:53 (check_struct_has_member)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Performing Test HAVE_STRUCT_TIMESPEC"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-ILIkky"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-ILIkky"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_STRUCT_TIMESPEC"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-ILIkky'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_c0cd6/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_c0cd6.dir/build.make CMakeFiles/cmTC_c0cd6.dir/build
+        Building C object CMakeFiles/cmTC_c0cd6.dir/src.c.o
+        /usr/bin/cc -DHAVE_STRUCT_TIMESPEC   -MD -MT CMakeFiles/cmTC_c0cd6.dir/src.c.o -MF CMakeFiles/cmTC_c0cd6.dir/src.c.o.d -o CMakeFiles/cmTC_c0cd6.dir/src.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-ILIkky/src.c"
+        Linking C executable cmTC_c0cd6
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c0cd6.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_c0cd6.dir/src.c.o -o cmTC_c0cd6
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:56 (check_c_compiler_flag)"
+      - "CMakeLists.txt:131 (generate_config_file)"
+    checks:
+      - "Performing Test HAVE_VISIBILITY"
+    directories:
+      source: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-BoH9cf"
+      binary: "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-BoH9cf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_VISIBILITY"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-BoH9cf'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_36ddf/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_36ddf.dir/build.make CMakeFiles/cmTC_36ddf.dir/build
+        Building C object CMakeFiles/cmTC_36ddf.dir/src.c.o
+        /usr/bin/cc -DHAVE_VISIBILITY  -fvisibility=hidden -MD -MT CMakeFiles/cmTC_36ddf.dir/src.c.o -MF CMakeFiles/cmTC_36ddf.dir/src.c.o.d -o CMakeFiles/cmTC_36ddf.dir/src.c.o -c "/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/libusb-cmake/CMakeFiles/CMakeScratch/TryCompile-BoH9cf/src.c"
+        Linking C executable cmTC_36ddf
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_36ddf.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_36ddf.dir/src.c.o -o cmTC_36ddf
+        
+      exitCode: 0
+...

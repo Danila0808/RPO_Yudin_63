@@ -1,0 +1,19 @@
+name: terminal_flutter
+description: Flutter terminal UI for the LR23 MIFARE transport card project.
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  terminal_dart:
+    path: ../terminal_dart
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

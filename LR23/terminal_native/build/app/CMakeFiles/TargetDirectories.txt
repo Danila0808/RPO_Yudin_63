@@ -1,0 +1,4 @@
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/app/CMakeFiles/mifare_terminal.dir
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/app/CMakeFiles/mt-cli.dir
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/app/CMakeFiles/edit_cache.dir
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/build/app/CMakeFiles/rebuild_cache.dir

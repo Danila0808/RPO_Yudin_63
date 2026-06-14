@@ -1,0 +1,5 @@
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/vendor/libusb-cmake/include/libusb-1.0/libusb.h
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/vendor/libusb-cmake/lib/libusb-1.0.dylib
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/vendor/libusb-cmake/lib/cmake/libusb/usb-1.0-targets.cmake
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/vendor/libusb-cmake/lib/cmake/libusb/usb-1.0-targets-release.cmake
+/Users/bogdanbarabanov/work/6_sem/RPO/lab4 /LR23/terminal_native/vendor/libusb-cmake/lib/cmake/libusb/libusb-config-version.cmake

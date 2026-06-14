@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  ".6"
+  "CMakeFiles/nfc.dir/buses/uart.c.o"
+  "CMakeFiles/nfc.dir/buses/uart.c.o.d"
+  "CMakeFiles/nfc.dir/buses/usbbus.c.o"
+  "CMakeFiles/nfc.dir/buses/usbbus.c.o.d"
+  "CMakeFiles/nfc.dir/chips/pn53x.c.o"
+  "CMakeFiles/nfc.dir/chips/pn53x.c.o.d"
+  "CMakeFiles/nfc.dir/conf.c.o"
+  "CMakeFiles/nfc.dir/conf.c.o.d"
+  "CMakeFiles/nfc.dir/drivers/pn532_uart.c.o"
+  "CMakeFiles/nfc.dir/drivers/pn532_uart.c.o.d"
+  "CMakeFiles/nfc.dir/drivers/pn53x_usb.c.o"
+  "CMakeFiles/nfc.dir/drivers/pn53x_usb.c.o.d"
+  "CMakeFiles/nfc.dir/iso14443-subr.c.o"
+  "CMakeFiles/nfc.dir/iso14443-subr.c.o.d"
+  "CMakeFiles/nfc.dir/log-internal.c.o"
+  "CMakeFiles/nfc.dir/log-internal.c.o.d"
+  "CMakeFiles/nfc.dir/log.c.o"
+  "CMakeFiles/nfc.dir/log.c.o.d"
+  "CMakeFiles/nfc.dir/mirror-subr.c.o"
+  "CMakeFiles/nfc.dir/mirror-subr.c.o.d"
+  "CMakeFiles/nfc.dir/nfc-device.c.o"
+  "CMakeFiles/nfc.dir/nfc-device.c.o.d"
+  "CMakeFiles/nfc.dir/nfc-emulation.c.o"
+  "CMakeFiles/nfc.dir/nfc-emulation.c.o.d"
+  "CMakeFiles/nfc.dir/nfc-internal.c.o"
+  "CMakeFiles/nfc.dir/nfc-internal.c.o.d"
+  "CMakeFiles/nfc.dir/nfc.c.o"
+  "CMakeFiles/nfc.dir/nfc.c.o.d"
+  "CMakeFiles/nfc.dir/target-subr.c.o"
+  "CMakeFiles/nfc.dir/target-subr.c.o.d"
+  "libnfc.6.0.0.dylib"
+  "libnfc.6.dylib"
+  "libnfc.dylib"
+  "libnfc.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/nfc.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
